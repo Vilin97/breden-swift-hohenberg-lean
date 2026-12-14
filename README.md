@@ -76,22 +76,61 @@ sha256sum "$export_dir/breden.ndjson"
 lake check --paranoid --from-export="$export_dir/breden.ndjson"
 ```
 
-The recorded export is 185,526,311 bytes. Its SHA-256 and the full checker
-matrix are in [audit-results.json](audit-results.json). All six checks bundled
-with Lean 4.36.0 accepted in 165.88 s total, including Con Leche and Con Ron in
-verified mode. Lean 4.37.0-rc1's paranoid checker also accepted.
+The recorded export is 185,526,311 bytes. Its SHA-256 and the
+full checker metadata are in [audit-results.json](audit-results.json).
 
-All 39 configurations in the pinned Arena snapshot ran against the export.
-The separate Arena runs for Con Leche, Con Ron, and Con Agua took 6.28 s,
-8.58 s, and 7.38 s, respectively. Runs could overlap, and their timings include
-each checker's preprocessing. MetaLean Fast accepted after the Arena filter,
-which preserved the target theorem record byte for byte.
+All six checks bundled with Lean 4.36.0 accepted in
+165.88 s total, including Con Leche and Con Ron in
+verified mode. The Lean 4.37.0-rc1 paranoid checker accepted in
+159.98 s.
+
+### Per-checker timings
+
+Of the 39 pinned Arena configurations, 28 accepted,
+6 declined, 3 timed out, one rejected, and one hit an allocation
+failure. The table shows elapsed wall-clock seconds, including each checker's
+preprocessing. Some runs overlapped. MetaLean Fast's Arena filter preserved the
+target theorem record byte for byte.
 [Checker configurations](https://github.com/leanprover/lean-kernel-arena/tree/3efc637ba8ee6b143e948343617db959bf524a9c/checkers)
 
-| Outcome | Count | Details |
+| Checker | Time (s) | Outcome |
 | --- | ---: | --- |
-| Accepted | 28 | Includes Lean.jl, RPyLean, and both Pestka variants |
-| Declined | 6 | Canonical Min, EVMLean, both Kefir variants, MetaLean Slow, Mini |
-| Timed out | 3 | Overfull and Vow at 30 s, Sedno at 400 s |
-| Rejected | 1 | Lean4COBOL |
-| Allocation failure | 1 | Logos Kernel under a local 44 GiB address-space cap |
+| `mini` | 0.226 | Declined |
+| `rpylean` | 1.316 | Accepted |
+| `nano-lean` | 1.566 | Accepted |
+| `evmlean` | 1.784 | Declined |
+| `pestka` | 2.171 | Accepted |
+| `metalean-slow` | 2.568 | Declined |
+| `gruszka` | 5.503 | Accepted |
+| `sokonanoda` | 5.622 | Accepted |
+| `con-ron-stream` | 6.024 | Accepted |
+| `con-leche` | 6.276 | Accepted |
+| `nanoclo` | 6.577 | Accepted |
+| `mathgraph` | 6.626 | Accepted |
+| `nanoda` | 6.924 | Accepted |
+| `con-agua` | 7.377 | Accepted |
+| `con-ron` | 8.579 | Accepted |
+| `nanobruijn` | 10.384 | Accepted |
+| `lean-jl` | 11.095 | Accepted |
+| `metalean-fast` | 12.394 | Accepted with Arena filter |
+| `pestka-wasm` | 13.498 | Accepted |
+| `kefir` | 17.622 | Declined |
+| `tenet` | 25.203 | Accepted |
+| `kefir-wasm` | 27.991 | Declined |
+| `lazylean` | 28.843 | Accepted |
+| `canonical-min` | 29.682 | Declined |
+| `vow-lean-kernel` | 30.001 | Timed out |
+| `overfull` | 30.024 | Timed out |
+| `alien` | 30.756 | Accepted |
+| `lean4cobol` | 48.696 | Rejected |
+| `eink0rn` | 48.950 | Accepted |
+| `kiota` | 51.041 | Accepted |
+| `official-nightly` | 51.821 | Accepted |
+| `ind-models` | 53.634 | Accepted |
+| `official` | 59.207 | Accepted |
+| `nanoclo-fortran` | 62.418 | Accepted |
+| `logos-kernel` | 95.280 | Allocation failure at 44 GiB address-space cap |
+| `lean4lean` | 109.822 | Accepted |
+| `tenet-jvm` | 126.382 | Accepted |
+| `tenet-hs` | 146.417 | Accepted |
+| `sedno` | 400.002 | Timed out |
