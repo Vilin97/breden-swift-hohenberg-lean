@@ -1,0 +1,441 @@
+{
+  "proof": {
+    "repository": "https://github.com/Vilin97/breden-swift-hohenberg-lean",
+    "revision": "ed85655a772dca4adbb88831734abde9b87f480a",
+    "theorem": "SwiftHohenberg.breden_theorem_1_3_7",
+    "lean": "4.36.0",
+    "mathlib_revision": "11aadab8833159a4c795a46cfcc60c81cec31b49",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "coefficient_mat_sha256": "085d835de6c0a520b32192b2e37a2dc9809cbc2706692ae224108dbc4d8fe5d9",
+    "coefficient_count": 51,
+    "coefficient_source": "https://github.com/MaximeBreden/HDR/blob/0aeb92d26707c4c8cc187b47704b92bdaec4ff2b/Code_HDR/data_SH.mat"
+  },
+  "export": {
+    "command": "lake env leanexport SwiftHohenberg -- SwiftHohenberg.breden_theorem_1_3_7",
+    "bytes": 185526311,
+    "sha256": "880a814766b48463582f842592dae7ac131cf6d43391e34b07cdd7636928e53b"
+  },
+  "build": {
+    "hardware": "AMD Ryzen 9 9955HX 16-Core Processor",
+    "scope": "Clean project builds with Mathlib artifacts cached",
+    "clean_elapsed_seconds": [
+      12.6,
+      14.18,
+      18.89
+    ],
+    "clean_median_seconds": 14.18,
+    "noop_seconds": 0.71,
+    "packed_certificate_seconds": 10.73,
+    "readable_array_certificate_seconds": 71.33,
+    "lean_source_physical_lines": 1415,
+    "certificate_physical_lines": 147,
+    "readable_array_certificate_physical_lines": 205,
+    "main_theorem_physical_lines_including_header": 11
+  },
+  "bundled_replay": {
+    "command": "lake check --paranoid --from-export=breden.ndjson",
+    "elapsed_seconds": 165.88,
+    "accepted": [
+      "Lean paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron",
+      "Lean default"
+    ]
+  },
+  "additional_lean_replay": {
+    "lean": "4.37.0-rc1",
+    "checker": "leanchecker-paranoid",
+    "status": "accepted",
+    "elapsed_seconds": 159.98
+  },
+  "arena_replay": {
+    "repository": "https://github.com/leanprover/lean-kernel-arena",
+    "revision": "3efc637ba8ee6b143e948343617db959bf524a9c",
+    "scope": "All 39 checker configurations at the pinned Arena revision",
+    "timing": "Wall clock per replay including preprocessing, with concurrent jobs",
+    "prior_snapshot_revision": "992179410db7959a6fa98dc5eb4c3a9af21a8184",
+    "prior_snapshot_changed_revisions": [
+      {
+        "name": "gruszka",
+        "revision": "1eb4f7e219bf32b8c5189f9ca0781f8775bbc1ae",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 1.771,
+        "source": "https://github.com/jasisz/gruszka"
+      },
+      {
+        "name": "kefir-wasm",
+        "revision": "6544873f6e994dfc95808dedd0b8adcc103333b3",
+        "status": "declined",
+        "exit_code": 2,
+        "elapsed_seconds": 32.08,
+        "detail": "Reduction-path resource budget exhausted.",
+        "source": "https://github.com/dmitrykorolev/kefir"
+      },
+      {
+        "name": "kefir",
+        "revision": "6544873f6e994dfc95808dedd0b8adcc103333b3",
+        "status": "declined",
+        "exit_code": 2,
+        "elapsed_seconds": 10.583,
+        "detail": "Reduction-path resource budget exhausted.",
+        "source": "https://github.com/dmitrykorolev/kefir"
+      },
+      {
+        "name": "pestka-wasm",
+        "revision": "667826b4b9971254f254769b095a8c9fde5ecce8",
+        "status": "superseded build stopped",
+        "exit_code": -15,
+        "elapsed_seconds": 208.046,
+        "detail": "Stopped the superseded December 6 build to make room for the latest checker matrix.",
+        "source": "https://github.com/jasisz/pestka"
+      },
+      {
+        "name": "pestka",
+        "revision": "667826b4b9971254f254769b095a8c9fde5ecce8",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 2.22,
+        "source": "https://github.com/jasisz/pestka"
+      }
+    ],
+    "results": [
+      {
+        "name": "alien",
+        "revision": "13cd627417c91985ff593a705c3945602a09f19d",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 30.756,
+        "source": "https://github.com/tani/alien",
+        "local_setup": "Built with the local SBCL toolchain."
+      },
+      {
+        "name": "canonical-min",
+        "revision": "0acb45dd44b724c7c5861f86106f03c63b7ca491",
+        "status": "declined",
+        "exit_code": 2,
+        "elapsed_seconds": 29.682,
+        "detail": "Unsupported declaration kind for NSMul.",
+        "source": "https://github.com/FrederickPu/Canonical-min"
+      },
+      {
+        "name": "con-agua",
+        "revision": "104d9cb8f71c0a2ac47447c46bd3c4878ac0c81a",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 7.377,
+        "source": "https://github.com/leanprover/con-agua"
+      },
+      {
+        "name": "con-leche",
+        "revision": "ac26ce1b1888592fb5677145bd033836deb19835",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 6.276,
+        "source": "https://github.com/leanprover/con-leche"
+      },
+      {
+        "name": "con-ron-stream",
+        "revision": "92e8450df937bbdbe45a629a2e69dbfb6e7e977c",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 6.024,
+        "source": "https://github.com/liaoliaojun/con-ron"
+      },
+      {
+        "name": "con-ron",
+        "revision": "88739d4e24951e72d7447b83ac4d79c6cd643dd8",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 8.579,
+        "source": "https://github.com/leanprover/con-ron"
+      },
+      {
+        "name": "eink0rn",
+        "revision": "ca5c1d24691011daba4c064f989f18d2d16cabd1",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 48.95,
+        "source": "https://github.com/Timeroot/eink0rn",
+        "local_setup": "Built with the local GHC toolchain."
+      },
+      {
+        "name": "evmlean",
+        "revision": "7157f684854897ec46a5e7c76ead46e3bfcd4ba3",
+        "status": "declined",
+        "exit_code": 2,
+        "elapsed_seconds": 1.784,
+        "detail": "Export exceeds the default 512000-byte input limit.",
+        "source": "https://github.com/FawadHa1der/evm_proof_checker",
+        "local_setup": "Replay was capped at 60 seconds."
+      },
+      {
+        "name": "gruszka",
+        "revision": "55cc010c13e8810e0e07f7337bbc23778282279c",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 5.503,
+        "source": "https://github.com/jasisz/gruszka"
+      },
+      {
+        "name": "ind-models",
+        "revision": "86caadd58c70f0cfc8455748994a781402276164",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 53.634,
+        "source": "https://github.com/nomeata/lean-inductive-models"
+      },
+      {
+        "name": "kefir-wasm",
+        "revision": "9c69e55d0d15dafd450dd75ee8d3c7ba65fb72ff",
+        "status": "declined",
+        "exit_code": 2,
+        "elapsed_seconds": 27.991,
+        "detail": "Reduction-path resource budget exhausted.",
+        "source": "https://github.com/dmitrykorolev/kefir"
+      },
+      {
+        "name": "kefir",
+        "revision": "9c69e55d0d15dafd450dd75ee8d3c7ba65fb72ff",
+        "status": "declined",
+        "exit_code": 2,
+        "elapsed_seconds": 17.622,
+        "detail": "Reduction-path resource budget exhausted.",
+        "source": "https://github.com/dmitrykorolev/kefir"
+      },
+      {
+        "name": "kiota",
+        "revision": "f7c09605e8fe7dc7ddcb3b1650aeb259793ee3aa",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 51.041,
+        "source": "https://github.com/sankalpsthakur/kiota"
+      },
+      {
+        "name": "lazylean",
+        "revision": "68c66fa18c1afe029512b90ecfe0b162c0dcd8fb",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 28.843,
+        "source": "https://github.com/corun1024/lazylean",
+        "local_setup": "Used two parallel jobs for the checker build."
+      },
+      {
+        "name": "lean-jl",
+        "revision": "2a76b1d63b1e82362dfff6c7b1af38434e573965",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 11.095,
+        "source": "https://github.com/tani/Lean.jl"
+      },
+      {
+        "name": "lean4cobol",
+        "revision": "d2e7b79c014ec3fa9aa8fb42f2b34d0ca479e3c8",
+        "status": "rejected",
+        "exit_code": 1,
+        "elapsed_seconds": 48.696,
+        "detail": "The checker rejected record 3445028 after parsing the export.",
+        "source": "https://github.com/kim-em/lean4cobol.git",
+        "local_setup": "Built with the local COBOL toolchain and enabled parser progress during replay."
+      },
+      {
+        "name": "lean4lean",
+        "revision": "932afa1419f8c9f21717cb01578cdd4d709df6be",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 109.822,
+        "source": "https://github.com/digama0/lean4lean"
+      },
+      {
+        "name": "logos-kernel",
+        "revision": "1e6ad5b7c640f8fb1780e7bf141b92a1b5a281c3",
+        "status": "checker error",
+        "exit_code": 134,
+        "elapsed_seconds": 95.28,
+        "detail": "Allocation failure at 44 GiB address-space cap, applied after RSS exceeded 25 GiB on the shared host.",
+        "source": "https://github.com/Brahmastra-Labs/logicaffeine"
+      },
+      {
+        "name": "mathgraph",
+        "revision": "bc704eebed4e009bc66af1a849f18315c11f1926",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 6.626,
+        "source": "https://github.com/metalogiclabs/mathgraph-lean-kernel"
+      },
+      {
+        "name": "metalean-fast",
+        "revision": "cc8ccb6036e30ed0510ef7bbdc9b0a5dc85b2f9d",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 12.394,
+        "detail": "Accepted after the Arena input filter. The original final theorem record was preserved byte for byte.",
+        "source": "https://github.com/intgrah/metalean"
+      },
+      {
+        "name": "metalean-slow",
+        "revision": "cc8ccb6036e30ed0510ef7bbdc9b0a5dc85b2f9d",
+        "status": "declined",
+        "exit_code": 2,
+        "elapsed_seconds": 2.568,
+        "detail": "Declined on a literal in the filtered input.",
+        "source": "https://github.com/intgrah/metalean"
+      },
+      {
+        "name": "mini",
+        "revision": "3a88e8c23b5135151f37eac4009ce94d6df5efd8",
+        "status": "declined",
+        "exit_code": 2,
+        "elapsed_seconds": 0.226,
+        "detail": "Natural number literals larger than 10 are unsupported.",
+        "source": "https://github.com/nomeata/lean-mini-kernel"
+      },
+      {
+        "name": "nano-lean",
+        "revision": "c0b4239d0ab38f9e2bbaad3ef1cd75a782c98c03",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 1.566,
+        "source": "https://github.com/sdiehl/nano-lean"
+      },
+      {
+        "name": "nanobruijn",
+        "revision": "2712fa699918ed2d0fb2a01bc56e5ddd1201542a",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 10.384,
+        "source": "https://github.com/nomeata/nanobruijn"
+      },
+      {
+        "name": "nanoclo-fortran",
+        "revision": "b3a13ef5f0ae98a56087bef11ee1ec80dde0ef30",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 62.418,
+        "source": "https://github.com/kim-em/nanoclo-fortran",
+        "local_setup": "Built with the local Fortran toolchain."
+      },
+      {
+        "name": "nanoclo",
+        "revision": "b8cefd0d0c76fe38c1db848e61816e1f23dca79e",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 6.577,
+        "source": "https://github.com/sgraf812/nanoclo"
+      },
+      {
+        "name": "nanoda",
+        "revision": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 6.924,
+        "source": "https://github.com/ammkrn/nanoda_lib"
+      },
+      {
+        "name": "official-nightly",
+        "revision": "nightly-2026-11-14",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 51.821
+      },
+      {
+        "name": "official",
+        "revision": "v4.35.0",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 59.207
+      },
+      {
+        "name": "overfull",
+        "revision": "b275736e035f6128f2237b22aab21e411f55be97",
+        "status": "timed out",
+        "exit_code": 124,
+        "elapsed_seconds": 30.024,
+        "detail": "Timed out at the Arena 30-second limit.",
+        "source": "https://github.com/kim-em/overfull"
+      },
+      {
+        "name": "pestka-wasm",
+        "revision": "da572c37a074470e55485afe32eb477a8c78c085",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 13.498,
+        "source": "https://github.com/jasisz/pestka"
+      },
+      {
+        "name": "pestka",
+        "revision": "da572c37a074470e55485afe32eb477a8c78c085",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 2.171,
+        "source": "https://github.com/jasisz/pestka"
+      },
+      {
+        "name": "rpylean",
+        "revision": "6407dda49a52b19a196be6929346b3e46fa4891b",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 1.316,
+        "source": "https://github.com/Julian/rpylean",
+        "local_setup": "Built with a local PyPy 2.7 runtime and a shallow PyPy source checkout."
+      },
+      {
+        "name": "sedno",
+        "revision": "4e340331d18e8167718dd834bdf5eccf89616971",
+        "status": "timed out",
+        "exit_code": 124,
+        "elapsed_seconds": 400.002,
+        "detail": "Timed out at the Arena 400-second limit.",
+        "source": "https://github.com/jasisz/sedno"
+      },
+      {
+        "name": "sokonanoda",
+        "revision": "9a021b66f804a1d1df68a981337c67413ef72f6b",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 5.622,
+        "source": "https://github.com/intgrah/sokonanoda"
+      },
+      {
+        "name": "tenet-hs",
+        "revision": "cbe7855013438519ee99ce933f9d57db896123a8",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 146.417,
+        "source": "https://github.com/keithadler/tenet-hs"
+      },
+      {
+        "name": "tenet-jvm",
+        "revision": "030f734975ab32c7ad8d27e37c4f1c6e2e88171d",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 126.382,
+        "source": "https://github.com/keithadler/tenet-jvm"
+      },
+      {
+        "name": "tenet",
+        "revision": "50464880ee2ac902f0a44b7ced3a0a9b51a52363",
+        "status": "accepted",
+        "exit_code": 0,
+        "elapsed_seconds": 25.203,
+        "source": "https://github.com/keithadler/tenet"
+      },
+      {
+        "name": "vow-lean-kernel",
+        "revision": "da680383c6a797cba1a356ed3ae533a3f8d5b507",
+        "status": "timed out",
+        "exit_code": 124,
+        "elapsed_seconds": 30.001,
+        "detail": "Timed out at the Arena 30-second limit.",
+        "source": "https://github.com/pmatos/vow-lean-kernel",
+        "local_setup": "Fetched the pinned Vow compiler revision with a shallow checkout."
+      }
+    ]
+  }
+}
